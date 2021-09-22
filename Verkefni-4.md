@@ -1,0 +1,1 @@
+![](https://github.com/thorhallurt/verksmidja1/blob/main/verkefni4/%C3%9E%C3%B3rhallur%20-%20simonsaysbox%203.svg)
