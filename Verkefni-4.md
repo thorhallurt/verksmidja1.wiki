@@ -11,14 +11,14 @@ Vandamálin með lokagerðini er að sumir víranir mínir eru of langir svo að
 
 ---
 
-### Fyrir neðan eru myndir af lóðun
+## Fyrir neðan eru myndir af lóðun
 
 ![](https://github.com/thorhallurt/verksmidja1/blob/main/verkefni4/IMG_20210922_100038.jpg)
-![](
-![](
-![](
-![](
-![](
-![](
-![](
-![](
+![](https://github.com/thorhallurt/verksmidja1/blob/main/verkefni4/IMG_20210922_100044.jpg)
+![](https://github.com/thorhallurt/verksmidja1/blob/main/verkefni4/IMG_20210922_100049.jpg)
+![](https://github.com/thorhallurt/verksmidja1/blob/main/verkefni4/IMG_20210922_100055.jpg)
+![](https://github.com/thorhallurt/verksmidja1/blob/main/verkefni4/IMG_20210922_100103.jpg)
+![](https://github.com/thorhallurt/verksmidja1/blob/main/verkefni4/IMG_20210922_100107.jpg)
+![](https://github.com/thorhallurt/verksmidja1/blob/main/verkefni4/IMG_20210922_100115.jpg)
+![](https://github.com/thorhallurt/verksmidja1/blob/main/verkefni4/IMG_20210922_100144.jpg)
+![](https://github.com/thorhallurt/verksmidja1/blob/main/verkefni4/IMG_20210922_100203.jpg)
