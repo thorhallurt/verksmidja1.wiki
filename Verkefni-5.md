@@ -1,15 +1,15 @@
-# 5)
+## 5)
 Free current er magnið af straum sem mótorinn dregur þegar hann er ekki í notkun.
 Stall current er magið af straum sem mótorinn dregur þegar hann er að halda á of mykilli þýngd.
 
-# 6)
+## 6)
 Spennusvið mótorsins er 3V - 12V.
 Hámarkshraði mótorsins á 6V er 11500RPM.
 Lausgangsstraumurinn á mótorinum er 70mA.
 Hámarksstraumurinn á mótorinum er 800mA
 Þvermál öxuls er 2mm.
 
-# 7)
+## 7)
 Snúningsvægi er kraftur fyrir hringi, hringurinn (hjólið) gerir línulegan kraft á endan hans þar sem hann tengir við jörðina.
 
 ## 8)
