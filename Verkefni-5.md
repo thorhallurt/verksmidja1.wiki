@@ -1,4 +1,17 @@
 ---
+
+## 1)
+Servo motor er ólíkur DC mótor því að servo motor getur ekki farið í fullan hring, DC mótor fer í hringi.
+Það er hægt að stjórna áttina að DC mótori með að skipta átt straums í rafrásini.
+
+---
+
+## 3)
+Munurinn á rafhlöðu og rafþétti er að rafhlaða notar efni til að geyma raforku.
+Í nonpolarized rafþéttu er það alveg sama hvort þú tengir + eða - í það, Í polarized rafþéttu þarf að tengja í bæði + og - á réttum stað.
+Það er gott að nota rafþéttu með mótor því að rafþétta getur passað að það sé ekki breytingar í spennu.
+
+---
 ## 5)
 Free current er magnið af straum sem mótorinn dregur þegar hann er ekki í notkun.
 Stall current er magið af straum sem mótorinn dregur þegar hann er að halda á of mykilli þýngd.
