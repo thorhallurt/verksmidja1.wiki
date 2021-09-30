@@ -31,7 +31,7 @@ Samsett gírlækkun = Lækkun1 * Lækkun2...
 25 = (60/12) * (60/12)
 Þá hækkar snúningsvægi með 25 sinnun en snúningshraði lækkar líka 25 sinnum.
 Þá ef snúningsvægi var 1Nm þá eftir lækkun verður það 25Nm,
-Ef snúningshraði var 1000RPM eftir lækkun mun það verða 250RPM.
+Ef snúningshraði var 1000RPM eftir lækkun mun það verða 40RPM.
 
 ---
 ## 11)
